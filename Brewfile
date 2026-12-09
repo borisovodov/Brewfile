@@ -30,6 +30,8 @@ brew "git"
 brew "pinentry"
 # GNU Privacy Guard (OpenPGP)
 brew "gnupg"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
 # Research tool for iOS & macOS devices
 brew "ipsw"
 # Mac App Store command-line interface
@@ -64,28 +66,14 @@ brew "yt-dlp"
 cask "affinity"
 # VPN client
 cask "amneziavpn"
-# Memory training application
-cask "anki"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Local-first genealogy for the AI era
 cask "borisovodov/taps/doru"
-# Online diagram software
-cask "drawio"
 # Web browser
 cask "firefox"
 # Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
-# Mathematical notation font for the IBM Plex family
-cask "font-ibm-plex-math"
-# Monospaced typeface for Latin and Cyrillic
-cask "font-ibm-plex-mono"
-# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
-cask "font-ibm-plex-sans"
-# Condensed neo-grotesque sans serif typeface by Mike Abbink and Bold Monday
-cask "font-ibm-plex-sans-condensed"
-# Scotch Roman serif typeface for Latin and Cyrillic
-cask "font-ibm-plex-serif"
 # Sans serif designed for interface text on screens
 cask "font-inter"
 # Narrow monospaced coding typeface with configurable character shapes
@@ -98,10 +86,6 @@ cask "font-iosevka-curly-slab"
 cask "font-iosevka-slab"
 # Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
-# Monospaced typeface for Latin, Greek and Cyrillic
-cask "font-lilex"
-# Monospaced typeface for programming and terminals
-cask "font-mononoki"
 # Serif system typeface for Apple platforms
 cask "font-new-york"
 # Monospaced typeface for Latin and Cyrillic
@@ -182,7 +166,6 @@ mas "Tampermonkey", id: 6738342400
 mas "Telegram", id: 747648890
 mas "TestFlight", id: 899247664
 mas "UTM", id: 1538878817
-mas "Windows App", id: 1295203466
 mas "Xcode", id: 497799835
 vscode "apust.rubber-theme"
 vscode "bradlc.vscode-tailwindcss"
