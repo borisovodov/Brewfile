@@ -62,6 +62,8 @@ brew "xcode-build-server"
 brew "yt-dlp"
 # Image editing and design software
 cask "affinity"
+# VPN client
+cask "amneziavpn"
 # Memory training application
 cask "anki"
 # App to build and share containerised applications and microservices
@@ -72,30 +74,55 @@ cask "borisovodov/taps/doru"
 cask "drawio"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Mathematical notation font for the IBM Plex family
 cask "font-ibm-plex-math"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-ibm-plex-sans"
+# Condensed neo-grotesque sans serif typeface by Mike Abbink and Bold Monday
 cask "font-ibm-plex-sans-condensed"
+# Scotch Roman serif typeface for Latin and Cyrillic
 cask "font-ibm-plex-serif"
+# Sans serif designed for interface text on screens
 cask "font-inter"
+# Narrow monospaced coding typeface with configurable character shapes
 cask "font-iosevka"
+# Narrow monospaced coding face with curved letterforms
 cask "font-iosevka-curly"
+# Narrow monospaced slab serif with curved letterforms
 cask "font-iosevka-curly-slab"
+# Narrow monospaced slab serif typeface for code
 cask "font-iosevka-slab"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# Monospaced typeface for Latin, Greek and Cyrillic
 cask "font-lilex"
+# Monospaced typeface for programming and terminals
 cask "font-mononoki"
+# Serif system typeface for Apple platforms
 cask "font-new-york"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-pt-mono"
+# Humanist sans serif typeface for Latin and Cyrillic
 cask "font-pt-sans"
+# Transitional serif typeface for Latin and Cyrillic
 cask "font-pt-serif"
+# San Francisco system typeface for Arabic
 cask "font-sf-arabic"
+# San Francisco system typeface for Armenian
 cask "font-sf-armenian"
+# Compact San Francisco system typeface for watchOS
 cask "font-sf-compact"
+# San Francisco system typeface for Georgian
 cask "font-sf-georgian"
+# San Francisco system typeface for Hebrew
 cask "font-sf-hebrew"
+# Monospaced San Francisco typeface for code and terminals
 cask "font-sf-mono"
+# San Francisco system typeface for Apple platforms
 cask "font-sf-pro"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -131,6 +158,8 @@ cask "yandex"
 cask "yandex-disk"
 # Yandex video calls and meetings platform
 cask "yandextelemost"
+# Multiplayer code editor
+cask "zed"
 # Video communication and virtual meeting platform
 cask "zoom"
 mas "Cleaner for Xcode", id: 1296084683
